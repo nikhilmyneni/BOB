@@ -1,0 +1,40 @@
+{
+  "name": "decentralized-voting",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "truffle test",
+    "dev": "lite-server --baseDir=\"./src/html\"",
+    "build:js": "npm run build:app && npm run build:admin && npm run build:results && npm run build:login",
+    "build:app": "npx browserify ./src/js/app.js -t babelify -o ./src/dist/app.bundle.js",
+    "build:admin": "npx browserify ./src/js/admin.js -t babelify -o ./src/dist/admin.bundle.js",
+    "build:results": "npx browserify ./src/js/results.js -t babelify -o ./src/dist/results.bundle.js",
+    "build:login": "npx browserify ./src/js/login.js -t babelify -o ./src/dist/login.bundle.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@metamask/detect-provider": "^2.0.0",
+    "@toruslabs/tss-dkls-lib": "^4.1.0",
+    "@toruslabs/tss-frost-lib": "^1.0.0",
+    "@truffle/contract": "^4.6.18",
+    "@web3auth/base": "^9.7.0",
+    "@web3auth/ethereum-mpc-provider": "^9.7.0",
+    "@web3auth/mpc-core-kit": "^3.5.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "ethers": "^6.15.0",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.0",
+    "web3": "^1.10.4"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.4",
+    "@babel/preset-env": "^7.28.3",
+    "babelify": "^10.0.0",
+    "browserify": "^17.0.1",
+    "lite-server": "^2.6.1"
+  }
+}

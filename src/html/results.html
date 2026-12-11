@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Voting Results</title>
+    <link rel="stylesheet" type="text/css" href="../css/results.css">
+  </head>
+  <body>
+    <div id="head" class="text-center">
+      <h1 align="center">Decentralized Voting — Results</h1>
+      <h3 align="center">
+        Status: <span id="votingStatus">Loading...</span> |
+        Dates: <span id="votingDates">Loading...</span> |
+        Total Votes: <span id="totalVotes">0</span>
+      </h3>
+    </div>
+
+    <div id="results" class="container">
+      <table class="table text-center">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Party</th>
+            <th>Votes</th>
+            <th>Share</th>
+          </tr>
+        </thead>
+        <tbody id="resultsTable"></tbody>
+      </table>
+      <div id="resultsMsg"></div>
+      <br>
+      <a href="/index.html" class="back-link">Back to Voting</a>
+    </div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="../dist/results.bundle.js"></script>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+node_modules
+build
+package-lock.json
+.env
+Database_API/.env
+.claude/
+desktop.ini
